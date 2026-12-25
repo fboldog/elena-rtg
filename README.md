@@ -1,8 +1,7 @@
 # Elena RTG
 
 An open-hardware RTG graphics card for Amiga Zorro II slots. A Sipeed Tang Nano 20K module
-(Gowin GW2AR-18 FPGA) sits on a carrier board and drives an HDMI monitor at up to 1360×768.
-Every part on it is still in production.
+(Gowin GW2AR-18 FPGA) with a carrier board, with HDMI/DVI output up to 1360×768.
 
 The goal is an cheap, hand solderable and in production hardware based card.
 
