@@ -11,8 +11,6 @@ The goal is an cheap, hand solderable and in production hardware based card.
 *Rev 2 carrier (KiCad render). The Tang Nano 20K, optional USB host module goes in 
 the Core2350B sockets (U11, right) or at the Pico footprint (U14, top).*
 
-Status: works in an A2000 under PrismRTG.
-
 ## Main features
 
 - **Zorro II card** with Autoconfig and a 4 MB board, working in an A2000 (Zorro II slots of an A3000 or
