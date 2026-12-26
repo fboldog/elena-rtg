@@ -3,13 +3,12 @@
 An open-hardware RTG graphics card for Amiga Zorro II slots. A Sipeed Tang Nano 20K module
 (Gowin GW2AR-18 FPGA) with a carrier board, with HDMI/DVI output up to 1360×768.
 
-The goal is an cheap, hand solderable and in production hardware based card.
-
+The goal is a cheap, hand-solderable card built from parts that are still in production.
 
 ![Rev 2 carrier board](docs/images/rev2_pcb.png)
 
-*Rev 2 carrier (KiCad render). The Tang Nano 20K, optional USB host module goes in 
-the Core2350B sockets (U11, right) or at the Pico footprint (U14, top).*
+*Rev 2 carrier (KiCad render). The Tang Nano 20K is in the middle; the optional USB host
+module goes in the Core2350B sockets (U11, right) or at the Pico footprint (U14, top).*
 
 ## Main features
 
@@ -21,8 +20,8 @@ the Core2350B sockets (U11, right) or at the Pico footprint (U14, top).*
 - **Colour depths**: 8-bit palette and 16-bit RGB565 in every mode, 32-bit up to 800×600
 - **2D blitter**: fill, copy, text (colour expansion), invert, patterns, lines and ellipses
 - **Hardware cursor**: 64×64, 3 colours
-- **Display padding**: shows 4:3 modes with black borders on wide monitors, where the 4:3 mode auto 
-  switching not working (unfortunately most of them)
+- **Display padding**: shows 4:3 modes with black borders on wide monitors that don't switch to 4:3
+  automatically (unfortunately most of them)
 - **Drivers**: A native PrismRTG driver and a Picasso96 `.card` driver
 
 ## Examples
@@ -65,3 +64,6 @@ and the card's tests.
 - Picasso96 or PrismRTG
 - AHI for HDMI audio
 
+## License
+
+The P96 driver, Amiga tools and gateware are GPL-3.0-or-later.
