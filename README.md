@@ -25,6 +25,17 @@ the Core2350B sockets (U11, right) or at the Pico footprint (U14, top).*
   switching not working (unfortunately most of them)
 - **Drivers**: A native PrismRTG driver and a Picasso96 `.card` driver
 
+## Examples
+Early demo via [Amiberry Zorro2 HWLink](https://github.com/fboldog/zorro2-amiberry-hwlink)
+
+https://raw.githubusercontent.com/fboldog/elena-rtg/refs/heads/main/docs/videos/zorro2rtg-with-nano20k-final.mp4
+
+or 
+
+https://clip.place/w/mQnxJ9eP2aFb8wrAajYt4S
+
+
+
 ## Optional features
 
 These need the USB host module on the carrier (Waveshare Core2350B, or a Raspberry Pi Pico or Pico 2):
